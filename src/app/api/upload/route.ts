@@ -60,6 +60,13 @@ export async function POST(request: Request) {
       });
     }
 
+    if (process.env.VERCEL) {
+      throw new ApiError(
+        "Cloudinary environment variables are not configured for production uploads. Please configure CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, and CLOUDINARY_API_SECRET or paste an image URL.",
+        400
+      );
+    }
+
     // Zero-cost local fallback when Cloudinary keys are not yet configured
     const uploadDir = path.join(process.cwd(), "public", "uploads");
     await mkdir(uploadDir, { recursive: true });

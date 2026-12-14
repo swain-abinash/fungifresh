@@ -5,6 +5,8 @@ import { ProductCatalogClient } from "@/components/products/ProductCatalogClient
 import { Breadcrumbs } from "@/components/navigation/Breadcrumbs";
 import { Badge } from "@/components/ui/badge";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "All Farm Products | Mushrooms, Dried & Fresh Fish",
   description:

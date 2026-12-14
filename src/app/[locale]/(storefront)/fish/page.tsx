@@ -10,6 +10,8 @@ import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { FEATURES } from "@/lib/features";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "Freshwater Fish | River Rohu, Katla, Tilapia & Pangasius",
   description:

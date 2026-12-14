@@ -8,6 +8,8 @@ import { Button } from "@/components/ui/button";
 import { ContactFormsClient } from "@/components/contact/ContactFormsClient";
 import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "Contact Us & Wholesale Supply",
   description:
