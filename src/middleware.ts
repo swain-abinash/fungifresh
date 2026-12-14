@@ -1,25 +1,28 @@
 import NextAuth from "next-auth";
 import createMiddleware from "next-intl/middleware";
-import { NextResponse } from "next/server";
+import type { NextRequest } from "next/server";
 import { authConfig } from "@/lib/auth.config";
 import { routing } from "@/i18n/routing";
 
 const { auth } = NextAuth(authConfig);
 const intlMiddleware = createMiddleware(routing);
 
-export default auth((req) => {
-  const { pathname } = req.nextUrl;
+type NextAuthMiddlewareFn = (
+  req: NextRequest,
+  ctx: { params: Promise<Record<string, string>> }
+) => Promise<Response>;
+
+export default async function middleware(request: NextRequest) {
+  const { pathname } = request.nextUrl;
 
   if (pathname.startsWith("/admin")) {
-    const role = (req.auth?.user as { role?: string } | undefined)?.role;
-    if (!req.auth?.user || (role !== "ADMIN" && role !== "STAFF")) {
-      return NextResponse.redirect(new URL("/login", req.url));
-    }
-    return NextResponse.next();
+    return (auth as unknown as NextAuthMiddlewareFn)(request, {
+      params: Promise.resolve({}),
+    });
   }
 
-  return intlMiddleware(req);
-});
+  return intlMiddleware(request);
+}
 
 export const config = {
   matcher: [
