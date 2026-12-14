@@ -1,5 +1,6 @@
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
+import { FEATURES } from "@/lib/features";
 import type { CompanySettingDTO, ProductDTO } from "@/types";
 
 export const productInclude = {
@@ -102,6 +103,7 @@ export async function getProductsCatalog(params: {
   search?: string;
   featuredOnly?: boolean;
   availableOnly?: boolean;
+  includeDisabledDivisions?: boolean;
   sort?: "newest" | "price_asc" | "price_desc" | "featured";
   page?: number;
   limit?: number;
@@ -112,7 +114,15 @@ export async function getProductsCatalog(params: {
 
   const where: Prisma.ProductWhereInput = {};
   if (params.type && params.type !== "ALL") {
+    if (!params.includeDisabledDivisions && !FEATURES.fisheries && params.type === "FISH") {
+      return {
+        items: [],
+        pagination: { page, limit, total: 0, totalPages: 1 },
+      };
+    }
     where.productType = params.type;
+  } else if (!params.includeDisabledDivisions && !FEATURES.fisheries) {
+    where.productType = { not: "FISH" };
   }
   if (params.categorySlug) {
     where.category = { slug: params.categorySlug };

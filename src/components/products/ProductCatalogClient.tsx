@@ -21,6 +21,7 @@ import { ProductCard } from "@/components/products/ProductCard";
 import { ProductComparisonModal } from "@/components/products/ProductComparisonModal";
 import { useCustomerPreferences } from "@/components/providers/CustomerPreferencesProvider";
 import { cn } from "@/lib/utils";
+import { FEATURES } from "@/lib/features";
 
 type FilterBucket = "ALL" | "FRESH_MUSHROOM" | "DRIED_MUSHROOM" | "FISH" | "ORGANIC_AGRI";
 
@@ -155,7 +156,9 @@ export function ProductCatalogClient({
         { key: "ALL", label: t("all"), icon: LayoutGrid },
         { key: "FRESH_MUSHROOM", label: t("freshMushrooms"), icon: Sprout },
         { key: "DRIED_MUSHROOM", label: t("driedMushrooms"), icon: Sun },
-        { key: "FISH", label: t("freshFish"), icon: Fish },
+        ...(FEATURES.fisheries
+          ? [{ key: "FISH" as const, label: t("freshFish"), icon: Fish }]
+          : []),
         { key: "ORGANIC_AGRI", label: t("futureAgri"), icon: Wheat },
       ];
 

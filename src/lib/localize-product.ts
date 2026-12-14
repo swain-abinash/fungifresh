@@ -253,6 +253,70 @@ const PRODUCT_TRANSLATIONS: Record<
       variety: "ଶୁଖିଲା ପାଳ ଛତୁ",
     },
   },
+  "lions-mane-gourmet-mushroom": {
+    hi: {
+      name: "लायंस मेन गॉरमेट मशरूम",
+      shortDescription:
+        "दुर्लभ और पौष्टिक सफेद लायंस मेन मशरूम — मस्तिष्क स्वास्थ्य और शानदार स्वाद के लिए प्रसिद्ध।",
+      categoryName: "ताज़ा मशरूम",
+      variety: "हेरिकियम एरिनेसियस",
+    },
+    or: {
+      name: "ଲାୟନ୍ସ ମେନ୍ ଗୌରମେଟ୍ ଛତୁ",
+      shortDescription:
+        "ବିରଳ ଓ ସ୍ୱାସ୍ଥ୍ୟକର ଧଳା ଲାୟନ୍ସ ମେନ୍ ଛତୁ — ମସ୍ତିଷ୍କ ସ୍ୱାସ୍ଥ୍ୟ ଏବଂ ଉତ୍କୃଷ୍ଟ ସ୍ୱାଦ ପାଇଁ।",
+      categoryName: "ତାଜା ଛତୁ",
+      variety: "ହେରିସିଅମ୍ ଏରିନାସିଅସ୍",
+    },
+  },
+  "king-oyster-mushroom": {
+    hi: {
+      name: "किंग ऑयस्टर मशरूम",
+      shortDescription:
+        "मोटे और मांसल तने वाले किंग ऑयस्टर मशरूम — ग्रिलिंग, टिक्का और स्टर-फ्राई के लिए श्रेष्ठ।",
+      categoryName: "ताज़ा मशरूम",
+      variety: "प्ल्यूरोटस एरिंगी",
+    },
+    or: {
+      name: "କିଙ୍ଗ୍ ଓଏଷ୍ଟର ଛତୁ",
+      shortDescription:
+        "ମୋଟା ଓ ମାଂସାଳ ଡେମ୍ଫଯୁକ୍ତ କିଙ୍ଗ୍ ଓଏଷ୍ଟର ଛତୁ — ଗ୍ରିଲ୍, ଟିକ୍କା ଏବଂ ଭଜା ପାଇଁ ଶ୍ରେଷ୍ଠ।",
+      categoryName: "ତାଜା ଛତୁ",
+      variety: "ପ୍ଲୁରେଟସ୍ ଏରିଙ୍ଗି",
+    },
+  },
+  "pink-rose-oyster-mushroom": {
+    hi: {
+      name: "पिंक रोज़ ऑयस्टर मशरूम",
+      shortDescription:
+        "ओडिशा की प्राकृतिक नमी में उगाए गए चमकीले गुलाबी ऑयस्टर मशरूम।",
+      categoryName: "ताज़ा मशरूम",
+      variety: "प्ल्यूरोटस ड्जामोर (पिंक)",
+    },
+    or: {
+      name: "ପିଙ୍କ୍ ରୋଜ୍ ଓଏଷ୍ଟର ଛତୁ",
+      shortDescription:
+        "ଓଡ଼ିଶାର ଉଷ୍ମ ଜଳବାୟୁରେ ଉତ୍ପାଦିତ ଉଜ୍ଜ୍ୱଳ ଗୋଲାପୀ ଓଏଷ୍ଟର ଛତୁ।",
+      categoryName: "ତାଜା ଛତୁ",
+      variety: "ପ୍ଲୁରେଟସ୍ ଜାମୋର୍ (ଗୋଲାପୀ)",
+    },
+  },
+  "organic-oyster-mushroom-powder": {
+    hi: {
+      name: "ऑर्गेनिक ऑयस्टर मशरूम पाउडर",
+      shortDescription:
+        "100% शुद्ध धूप में सूखे ऑयस्टर मशरूम का प्रोटीन और उमामी सुपरफूड पाउडर।",
+      categoryName: "सूखा मशरूम",
+      variety: "पिसा हुआ प्ल्यूरोटस ऑस्ट्रेटस",
+    },
+    or: {
+      name: "ଜୈବିକ ଓଏଷ୍ଟର ଛତୁ ପାଉଡର୍",
+      shortDescription:
+        "୧୦୦% ଶୁଦ୍ଧ ଖରାରେ ଶୁଖା ପାଳ ଛତୁ ପ୍ରୋଟିନ୍ ଏବଂ ସୁପରଫୁଡ୍ ପାଉଡର୍।",
+      categoryName: "ଶୁଖିଲା ଛତୁ",
+      variety: "ଛତୁ ପାଉଡର୍",
+    },
+  },
 };
 
 export function localizeProduct(product: ProductDTO, locale: string): ProductDTO {

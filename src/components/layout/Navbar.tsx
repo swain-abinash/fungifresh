@@ -18,6 +18,7 @@ import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
 import { useCustomerPreferences } from "@/components/providers/CustomerPreferencesProvider";
 import { cn } from "@/lib/utils";
 import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
+import { FEATURES } from "@/lib/features";
 
 export function Navbar({
   companyName,
@@ -35,7 +36,7 @@ export function Navbar({
   const navLinks = [
     { href: "/", label: t("home") },
     { href: "/mushrooms", label: t("mushrooms") },
-    { href: "/fish", label: t("fish") },
+    ...(FEATURES.fisheries ? [{ href: "/fish", label: t("fish") }] : []),
     { href: "/products", label: t("products") },
     { href: "/about", label: t("about") },
     { href: "/contact", label: t("contact") },

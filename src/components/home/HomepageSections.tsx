@@ -15,6 +15,7 @@ import {
   Sparkles,
   Sprout,
   Star,
+  Sun,
   ThermometerSnowflake,
   Truck,
 } from "lucide-react";
@@ -25,6 +26,7 @@ import { Badge } from "@/components/ui/badge";
 import { ProductCard } from "@/components/products/ProductCard";
 import { FadeInUp } from "@/components/shared/MotionWrapper";
 import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
+import { FEATURES } from "@/lib/features";
 
 export function HomepageSections({
   featuredProducts,
@@ -121,8 +123,16 @@ export function HomepageSections({
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl border border-[var(--ff-border)] shadow-2xl">
                 <Image
-                  src="/images/hero-farm.jpg"
-                  alt="Freshly harvested mushrooms and freshwater fish at FungiFresh Agro farm"
+                  src={
+                    FEATURES.fisheries
+                      ? "/images/hero-farm.jpg"
+                      : "/images/mushroom-palachatu.jpg"
+                  }
+                  alt={
+                    FEATURES.fisheries
+                      ? "Freshly harvested mushrooms and freshwater fish at FungiFresh Agro farm"
+                      : "Freshly harvested Odisha Palachatu and organic mushrooms at FungiFresh Agro farm"
+                  }
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -206,41 +216,79 @@ export function HomepageSections({
             </FadeInUp>
 
             <FadeInUp delay={0.12}>
-              <Link
-                href="/fish"
-                className="group relative block overflow-hidden rounded-3xl border border-[var(--ff-border)] bg-[var(--ff-surface-alt)] shadow-sm hover:shadow-xl transition-all"
-              >
-                <div className="relative h-72 w-full overflow-hidden">
-                  <Image
-                    src="/images/fish-rohu.jpg"
-                    alt="Freshwater Rohu, Katla and Tilapia fish from FungiFresh ponds"
-                    fill
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
-                  <div className="absolute top-4 left-4">
-                    <Badge variant="ocean">
-                      <Fish className="h-3.5 w-3.5" />
-                      {t("fishDivision")}
-                    </Badge>
+              {FEATURES.fisheries ? (
+                <Link
+                  href="/fish"
+                  className="group relative block overflow-hidden rounded-3xl border border-[var(--ff-border)] bg-[var(--ff-surface-alt)] shadow-sm hover:shadow-xl transition-all"
+                >
+                  <div className="relative h-72 w-full overflow-hidden">
+                    <Image
+                      src="/images/fish-rohu.jpg"
+                      alt="Freshwater Rohu, Katla and Tilapia fish from FungiFresh ponds"
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+                    <div className="absolute top-4 left-4">
+                      <Badge variant="ocean">
+                        <Fish className="h-3.5 w-3.5" />
+                        {t("fishDivision")}
+                      </Badge>
+                    </div>
+                    <div className="absolute bottom-5 left-6 right-6 text-white">
+                      <h3 className="font-serif text-2xl font-bold">
+                        {t("freshFish")}
+                      </h3>
+                      <p className="mt-1 text-sm text-white/90">
+                        {t("fishDivDesc")}
+                      </p>
+                    </div>
                   </div>
-                  <div className="absolute bottom-5 left-6 right-6 text-white">
-                    <h3 className="font-serif text-2xl font-bold">
-                      {t("freshFish")}
-                    </h3>
-                    <p className="mt-1 text-sm text-white/90">
-                      {t("fishDivDesc")}
-                    </p>
+                  <div className="flex items-center justify-between px-6 py-4 bg-[var(--ff-surface)]">
+                    <span className="text-sm font-semibold text-[var(--ff-accent-blue)]">
+                      {t("browseFish")}
+                    </span>
+                    <ArrowRight className="h-4 w-4 text-[var(--ff-accent-blue)] transition-transform group-hover:translate-x-1" />
                   </div>
-                </div>
-                <div className="flex items-center justify-between px-6 py-4 bg-[var(--ff-surface)]">
-                  <span className="text-sm font-semibold text-[var(--ff-accent-blue)]">
-                    {t("browseFish")}
-                  </span>
-                  <ArrowRight className="h-4 w-4 text-[var(--ff-accent-blue)] transition-transform group-hover:translate-x-1" />
-                </div>
-              </Link>
+                </Link>
+              ) : (
+                <Link
+                  href="/products"
+                  className="group relative block overflow-hidden rounded-3xl border border-[var(--ff-border)] bg-[var(--ff-surface-alt)] shadow-sm hover:shadow-xl transition-all"
+                >
+                  <div className="relative h-72 w-full overflow-hidden">
+                    <Image
+                      src="/images/mushroom-shiitake.jpg"
+                      alt="Sun-dried gourmet mushrooms and mushroom powder by FungiFresh Agro"
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+                    <div className="absolute top-4 left-4">
+                      <Badge variant="earth">
+                        <Sun className="h-3.5 w-3.5" />
+                        {t("driedDivision")}
+                      </Badge>
+                    </div>
+                    <div className="absolute bottom-5 left-6 right-6 text-white">
+                      <h3 className="font-serif text-2xl font-bold">
+                        {t("driedMushroomsTitle")}
+                      </h3>
+                      <p className="mt-1 text-sm text-white/90">
+                        {t("driedMushroomsDesc")}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-center justify-between px-6 py-4 bg-[var(--ff-surface)]">
+                    <span className="text-sm font-semibold text-[var(--ff-primary)]">
+                      {t("browseDried")}
+                    </span>
+                    <ArrowRight className="h-4 w-4 text-[var(--ff-primary)] transition-transform group-hover:translate-x-1" />
+                  </div>
+                </Link>
+              )}
             </FadeInUp>
           </div>
         </div>

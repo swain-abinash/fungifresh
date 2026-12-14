@@ -1,19 +1,22 @@
 import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
+import { FEATURES } from "@/lib/features";
 
 export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
-  const staticRoutes: MetadataRoute.Sitemap = [
+  const staticPaths = [
     "",
     "/products",
     "/mushrooms",
-    "/fish",
+    ...(FEATURES.fisheries ? ["/fish"] : []),
     "/about",
     "/contact",
-  ].map((route) => ({
+  ];
+
+  const staticRoutes: MetadataRoute.Sitemap = staticPaths.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
     changeFrequency: route === "" ? "daily" : "weekly",
@@ -22,6 +25,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   try {
     const products = await prisma.product.findMany({
+      where: FEATURES.fisheries ? {} : { productType: { not: "FISH" } },
       select: { slug: true, updatedAt: true },
     });
 

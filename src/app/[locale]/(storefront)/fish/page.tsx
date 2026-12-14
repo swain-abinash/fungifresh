@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Fish, CheckCircle2 } from "lucide-react";
+import { Fish, CheckCircle2, Sprout, ArrowRight } from "lucide-react";
 import { getCompanySettings, getProductsCatalog } from "@/lib/queries";
 import { ProductCatalogClient } from "@/components/products/ProductCatalogClient";
 import { Breadcrumbs } from "@/components/navigation/Breadcrumbs";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Link } from "@/i18n/navigation";
+import { FEATURES } from "@/lib/features";
 
 export const metadata: Metadata = {
   title: "Freshwater Fish | River Rohu, Katla, Tilapia & Pangasius",
@@ -28,6 +31,41 @@ export default async function FishPage({
     getTranslations("nav"),
     getTranslations("home"),
   ]);
+
+  if (!FEATURES.fisheries) {
+    return (
+      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-16">
+        <Breadcrumbs items={[{ label: tNav("fish") }]} />
+        <div className="rounded-3xl border border-[var(--ff-border)] bg-[var(--ff-surface)] p-8 sm:p-12 text-center space-y-5 shadow-sm">
+          <Badge variant="ocean" className="mx-auto">
+            <Fish className="h-3.5 w-3.5" />
+            Phase 2 Expansion
+          </Badge>
+          <h1 className="font-serif text-3xl sm:text-4xl font-bold">
+            Freshwater Aquaculture Launching Soon
+          </h1>
+          <p className="text-[var(--ff-text-muted)] max-w-xl mx-auto">
+            We are currently focusing 100% on fresh &amp; dried Odisha mushroom
+            cultivation (Palachatu, Button, Oyster, Shiitake &amp; Lion&apos;s
+            Mane). Our freshwater fisheries division will launch in the next
+            phase!
+          </p>
+          <div className="flex flex-wrap justify-center gap-3 pt-2">
+            <Button asChild size="lg">
+              <Link href="/mushrooms">
+                <Sprout className="h-4 w-4" />
+                {tHome("browseMushroom")}
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" size="lg">
+              <Link href="/products">{tHome("viewAllProducts")}</Link>
+            </Button>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="pb-16">

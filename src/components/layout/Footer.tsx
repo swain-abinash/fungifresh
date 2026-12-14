@@ -7,6 +7,7 @@ import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import type { CompanySettingDTO } from "@/types";
 import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
+import { FEATURES } from "@/lib/features";
 
 export function Footer({ settings }: { settings: CompanySettingDTO }) {
   const t = useTranslations("footer");
@@ -53,11 +54,13 @@ export function Footer({ settings }: { settings: CompanySettingDTO }) {
                   {tNav("mushrooms")}
                 </Link>
               </li>
-              <li>
-                <Link href="/fish" className="hover:text-white transition-colors">
-                  {tNav("fish")}
-                </Link>
-              </li>
+              {FEATURES.fisheries && (
+                <li>
+                  <Link href="/fish" className="hover:text-white transition-colors">
+                    {tNav("fish")}
+                  </Link>
+                </li>
+              )}
               <li>
                 <Link href="/products" className="hover:text-white transition-colors">
                   {tNav("products")}
