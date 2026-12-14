@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FungiFresh Pvt. Ltd. — Farm-to-Table Full-Stack Platform
 
-## Getting Started
+> **"Freshness from Farm to Table."**  
+> Built for **FungiFresh Pvt. Ltd.** covering organic mushroom cultivation, sustainable freshwater fish farming, WhatsApp-first ordering, and an extensible architecture ready for future organic agriculture and food lines.
 
-First, run the development server:
+---
+
+## Tech Stack
+
+- **Framework:** Next.js 15+ (App Router, TypeScript, Server & Client Components)
+- **Styling & Motion:** Tailwind CSS v4, custom shadcn/ui primitives, Lucide React, Framer Motion
+- **Database & ORM:** **MariaDB 11.6+** + **Prisma ORM** (`mysql` provider)
+- **Authentication:** **Auth.js v5** (`next-auth@beta`) with JWT sessions and `ADMIN`/`STAFF` role-based access control
+- **Validation & Forms:** Zod + React Hook Form + centralized API error handling & rate limiting
+- **Charts & Media:** Recharts (7-day analytics) + Cloudinary image uploads (with zero-cost local `/public/uploads` fallback)
+
+---
+
+## Zero-Cost / Free-Tier Deployment Architecture
+
+Designed to launch at **$0/month** and scale seamlessly when revenue grows:
+
+1. **App Hosting:** Vercel Hobby Tier (free Next.js hosting + SSL + CI/CD)
+2. **MariaDB / MySQL Database:**
+   - Local dev: MariaDB 11.6 (`127.0.0.1:3307` or `3306`)
+   - Free production cloud options: **Aiven Free MySQL/MariaDB**, **TiDB Serverless** (MySQL-compatible), or a low-cost MariaDB VPS
+3. **Images:** **Cloudinary Free Tier** (25 GB storage/bandwidth/mo) or built-in local assets under `public/images`
+4. **WhatsApp Ordering:** Native `https://wa.me/<number>?text=...` deep links with DB-persisted enquiry tracking (zero WhatsApp Business API fees)
+
+---
+
+## Local Setup & Database Migrations
+
+### 1. Environment Variables
+
+Copy `.env.example` to `.env`:
+
+```bash
+cp .env.example .env
+```
+
+Configure `DATABASE_URL` for your MariaDB instance:
+
+```env
+DATABASE_URL="mysql://root:yourpassword@127.0.0.1:3306/fungifresh"
+AUTH_SECRET="replace-with-32-char-random-secret"
+AUTH_URL="http://localhost:3000"
+NEXT_PUBLIC_SITE_URL="http://localhost:3000"
+NEXT_PUBLIC_WHATSAPP_NUMBER="919876543210"
+```
+
+*(Optional for cloud image uploads)*:
+
+```env
+CLOUDINARY_CLOUD_NAME=""
+CLOUDINARY_API_KEY=""
+CLOUDINARY_API_SECRET=""
+```
+
+### 2. Install Dependencies & Run Migrations
+
+```bash
+npm install
+npx prisma generate
+npx prisma migrate dev --name init
+npm run db:seed
+```
+
+### 3. Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) for the storefront and [http://localhost:3000/admin](http://localhost:3000/admin) for the Admin Dashboard.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Seeded Admin Credentials
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Admin:** `admin@fungifresh.com` / `Admin@12345`
+- **Staff:** `staff@fungifresh.com` / `Staff@12345`
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Production Deployment (Vercel + Cloud MariaDB)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push repository to GitHub and import into **Vercel**.
+2. Set all environment variables (`DATABASE_URL`, `AUTH_SECRET`, `AUTH_URL`, `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_WHATSAPP_NUMBER`, and optional Cloudinary keys).
+3. Run production database migrations against your production MariaDB URL:
+   ```bash
+   npx prisma migrate deploy
+   npm run db:seed
+   ```
+4. Deploy (`npm run build`).
