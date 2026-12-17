@@ -21,7 +21,7 @@ export function Footer({ settings }: { settings: CompanySettingDTO }) {
           {/* Brand Column */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="relative h-16 w-16 overflow-hidden rounded-full bg-white shadow-md shrink-0">
+              <div className="relative h-16 w-16 overflow-hidden rounded-full ring-1 ring-white/25 shadow-md shrink-0">
                 <Image
                   src="/images/shroombari-logo.png"
                   alt={settings.companyName}

@@ -12,7 +12,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Fresh & Dried Organic Mushrooms | Oyster, Button, Shiitake & Milky",
   description:
-    "Shop freshly harvested and sun-dried Pearl Oyster, White Button, Forest Shiitake, and Milky Mushrooms grown organically by ShroomBari Agro Pvt. Ltd.",
+    "Shop freshly harvested and sun-dried Pearl Oyster, White Button, Forest Shiitake, and Milky Mushrooms grown organically by ShroomBari Pvt. Ltd.",
   alternates: { canonical: "/mushrooms" },
 };
 

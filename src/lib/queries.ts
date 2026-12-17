@@ -70,7 +70,7 @@ export async function getCompanySettings(): Promise<CompanySettingDTO> {
   });
   if (!settings) {
     return {
-      companyName: "ShroomBari Agro Pvt. Ltd.",
+      companyName: "ShroomBari Pvt. Ltd.",
       tagline: "Freshness for a Healthier Tomorrow",
       email: "hello@shroombari.com",
       phone: "+91 82607 86910",

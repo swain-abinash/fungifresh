@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "All Farm Products | Mushrooms, Dried & Fresh Fish",
   description:
-    "Browse fresh mushrooms, sun-dried mushrooms, freshwater fish, and organic agro produce from ShroomBari Agro Pvt. Ltd.",
+    "Browse fresh mushrooms, sun-dried mushrooms, freshwater fish, and organic agro produce from ShroomBari Pvt. Ltd.",
   alternates: { canonical: "/products" },
 };
 

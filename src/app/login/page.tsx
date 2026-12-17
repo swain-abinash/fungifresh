@@ -55,10 +55,10 @@ export default function LoginPage() {
 
         <div className="rounded-3xl border border-[#E2DEC9] bg-white p-8 shadow-lg space-y-6">
           <div className="flex items-center gap-3">
-            <div className="relative h-14 w-14 overflow-hidden rounded-full bg-white shadow-sm shrink-0">
+            <div className="relative h-14 w-14 overflow-hidden rounded-full shadow-sm shrink-0">
               <Image
                 src="/images/shroombari-logo.png"
-                alt="ShroomBari Agro Pvt. Ltd."
+                alt="ShroomBari Pvt. Ltd."
                 fill
                 priority
                 unoptimized

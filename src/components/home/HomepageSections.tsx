@@ -130,8 +130,8 @@ export function HomepageSections({
                   }
                   alt={
                     FEATURES.fisheries
-                      ? "Freshly harvested mushrooms and freshwater fish at ShroomBari Agro farm"
-                      : "Freshly harvested Odisha Palachatu and organic mushrooms at ShroomBari Agro farm"
+                      ? "Freshly harvested mushrooms and freshwater fish at ShroomBari farm"
+                      : "Freshly harvested Odisha Palachatu and organic mushrooms at ShroomBari farm"
                   }
                   fill
                   priority
@@ -185,7 +185,7 @@ export function HomepageSections({
                 <div className="relative h-72 w-full overflow-hidden">
                   <Image
                     src="/images/mushroom-oyster.jpg"
-                    alt="Fresh and dried organic mushrooms cultivated by ShroomBari Agro"
+                    alt="Fresh and dried organic mushrooms cultivated by ShroomBari"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -260,7 +260,7 @@ export function HomepageSections({
                   <div className="relative h-72 w-full overflow-hidden">
                     <Image
                       src="/images/mushroom-shiitake.jpg"
-                      alt="Sun-dried gourmet mushrooms and mushroom powder by ShroomBari Agro"
+                      alt="Sun-dried gourmet mushrooms and mushroom powder by ShroomBari"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"

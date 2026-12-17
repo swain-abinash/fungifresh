@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = {
   title: "About Us | Our Farm-to-Table Story & Roadmap",
   description:
-    "Learn about ShroomBari Agro Pvt. Ltd. — our organic mushroom farms, sustainable freshwater fisheries, and roadmap into complete organic agriculture.",
+    "Learn about ShroomBari Pvt. Ltd. — our organic mushroom farms, sustainable freshwater fisheries, and roadmap into complete organic agriculture.",
   alternates: { canonical: "/about" },
 };
 
@@ -32,12 +32,12 @@ export default async function AboutPage({
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-5">
-              <Badge variant="leaf">ShroomBari Agro Pvt. Ltd.</Badge>
+              <Badge variant="leaf">ShroomBari Pvt. Ltd.</Badge>
               <h1 className="font-serif text-4xl sm:text-5xl font-bold leading-tight">
                 Building India&apos;s Trusted Integrated Agro &amp; Aquaculture Brand
               </h1>
               <p className="text-[var(--ff-text-muted)] text-base sm:text-lg leading-relaxed">
-                ShroomBari Agro Pvt. Ltd. was founded on a straightforward
+                ShroomBari Pvt. Ltd. was founded on a straightforward
                 promise:{" "}
                 <strong className="text-[var(--ff-primary)]">
                   Freshness for a Healthier Tomorrow.

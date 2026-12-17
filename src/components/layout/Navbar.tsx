@@ -52,7 +52,7 @@ export function Navbar({
         <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
           {/* Official Brand Logo */}
           <Link href="/" className="flex items-center gap-2.5 group shrink-0">
-            <div className="relative h-11 w-11 overflow-hidden rounded-full bg-white shadow-sm shrink-0">
+            <div className="relative h-11 w-11 overflow-hidden rounded-full shadow-sm shrink-0">
               <Image
                 src="/images/shroombari-mark.png"
                 alt={companyName}
@@ -68,7 +68,7 @@ export function Navbar({
                 {tBrand("shortName")}
               </span>
               <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--ff-secondary)] mt-0.5">
-                Agro Pvt. Ltd.
+                Pvt. Ltd.
               </span>
             </div>
           </Link>

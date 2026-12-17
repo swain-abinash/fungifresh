@@ -1,7 +1,7 @@
-# ShroomBari Agro Pvt. Ltd. — Farm-to-Table Full-Stack Platform
+# ShroomBari Pvt. Ltd. — Farm-to-Table Full-Stack Platform
 
 > **"Freshness for a Healthier Tomorrow."**  
-> Built for **ShroomBari Agro Pvt. Ltd.** covering organic mushroom cultivation, sustainable freshwater fish farming (feature-flagged), WhatsApp-first ordering, and an extensible architecture ready for future organic agriculture and food lines.
+> Built for **ShroomBari Pvt. Ltd.** covering organic mushroom cultivation, sustainable freshwater fish farming (feature-flagged), WhatsApp-first ordering, and an extensible architecture ready for future organic agriculture and food lines.
 
 ---
 

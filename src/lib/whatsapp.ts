@@ -84,7 +84,7 @@ export function buildAdminReplyWhatsAppMessage(
   const lines = [
     `Hello ${greetingName},`,
     "",
-    "Thank you for reaching out to ShroomBari Agro Pvt. Ltd.!",
+    "Thank you for reaching out to ShroomBari Pvt. Ltd.!",
     "",
     `We have received your enquiry${productPart}. Our team is happy to confirm today's fresh farm availability and best pricing for you.`,
     "",

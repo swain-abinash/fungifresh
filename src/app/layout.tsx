@@ -39,17 +39,17 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "ShroomBari Agro Pvt. Ltd. | Freshness for a Healthier Tomorrow",
-    template: "%s | ShroomBari Agro Pvt. Ltd.",
+    default: "ShroomBari Pvt. Ltd. | Freshness for a Healthier Tomorrow",
+    template: "%s | ShroomBari Pvt. Ltd.",
   },
   description:
-    "Farm-fresh organic mushrooms, dried gourmet mushrooms, and clean agro produce harvested daily by ShroomBari Agro Pvt. Ltd.",
+    "Farm-fresh organic mushrooms, dried gourmet mushrooms, and clean agro produce harvested daily by ShroomBari Pvt. Ltd.",
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
-    siteName: "ShroomBari Agro Pvt. Ltd.",
-    title: "ShroomBari Agro Pvt. Ltd. | Freshness for a Healthier Tomorrow",
+    siteName: "ShroomBari Pvt. Ltd.",
+    title: "ShroomBari Pvt. Ltd. | Freshness for a Healthier Tomorrow",
     description:
       "Morning-harvested Odisha Palachatu, Button, Oyster, Shiitake & Lion's Mane mushrooms delivered straight from our farms to your kitchen.",
     images: [
@@ -57,13 +57,13 @@ export const metadata: Metadata = {
         url: "/images/hero-farm.jpg",
         width: 1200,
         height: 630,
-        alt: "ShroomBari Agro farm-to-table fresh mushrooms",
+        alt: "ShroomBari farm-to-table fresh mushrooms",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "ShroomBari Agro Pvt. Ltd. | Freshness for a Healthier Tomorrow",
+    title: "ShroomBari Pvt. Ltd. | Freshness for a Healthier Tomorrow",
     description:
       "Morning-harvested organic mushrooms and agro produce from ShroomBari.",
     images: ["/images/hero-farm.jpg"],

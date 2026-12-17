@@ -267,7 +267,7 @@ model ContactMessage {
 
 model CompanySetting {
   id                 String   @id @default("default")
-  companyName        String   @default("ShroomBari Agro Pvt. Ltd.") @db.VarChar(160)
+  companyName        String   @default("ShroomBari Pvt. Ltd.") @db.VarChar(160)
   tagline            String   @default("Freshness for a Healthier Tomorrow") @db.VarChar(255)
   email              String   @default("hello@shroombari.com") @db.VarChar(180)
   phone              String   @default("+91 98765 43210") @db.VarChar(30)

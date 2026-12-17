@@ -46,10 +46,10 @@ export function AdminSidebar({
       <div className="space-y-6">
         <div className="flex items-center justify-between">
           <Link href="/admin" className="flex items-center gap-2.5">
-            <div className="relative h-11 w-11 overflow-hidden rounded-full bg-white shadow-sm shrink-0">
+            <div className="relative h-11 w-11 overflow-hidden rounded-full ring-1 ring-white/25 shadow-sm shrink-0">
               <Image
                 src="/images/shroombari-mark.png"
-                alt="ShroomBari Agro"
+                alt="ShroomBari Pvt. Ltd."
                 fill
                 priority
                 unoptimized

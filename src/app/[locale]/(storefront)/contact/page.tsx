@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Contact Us & Wholesale Supply",
   description:
-    "Reach ShroomBari Agro Pvt. Ltd. for retail mushroom & fresh fish orders, WhatsApp dispatch, and wholesale HORECA supply contracts.",
+    "Reach ShroomBari Pvt. Ltd. for retail mushroom & fresh fish orders, WhatsApp dispatch, and wholesale HORECA supply contracts.",
   alternates: { canonical: "/contact" },
 };
 
