@@ -1,7 +1,7 @@
 {
   "brand": {
-    "name": "FungiFresh Agro Pvt. Ltd.",
-    "shortName": "FungiFresh",
+    "name": "ShroomBari Agro Pvt. Ltd.",
+    "shortName": "ShroomBari",
     "tagline": "Freshness for a Healthier Tomorrow",
     "subtitle": "Farm to Table · Mushrooms · Fisheries · Organic Agro"
   },
@@ -23,7 +23,7 @@
     "badge": "Odisha-First Organic Mushroom Cultivation",
     "heroTitlePre": "Freshness from",
     "heroTitleHighlight": "Farm to Table.",
-    "heroDesc": "At FungiFresh Agro Pvt. Ltd., we cultivate pesticide-free Odisha Palachatu (Paddy Straw), White & Cremini Button, Pearl & King Oyster, Shiitake, Lion's Mane, Milky, and Sun-Dried Mushrooms — harvested at dawn and dispatched fresh directly to homes, chefs, and wholesale buyers.",
+    "heroDesc": "At ShroomBari Agro Pvt. Ltd., we cultivate pesticide-free Odisha Palachatu (Paddy Straw), White & Cremini Button, Pearl & King Oyster, Shiitake, Lion's Mane, Milky, and Sun-Dried Mushrooms — harvested at dawn and dispatched fresh directly to homes, chefs, and wholesale buyers.",
     "exploreProducts": "Explore Mushrooms",
     "contactUs": "Contact Us",
     "orderWhatsapp": "Order on WhatsApp",
@@ -52,8 +52,8 @@
     "featuredTitle": "Featured Mushroom Harvest",
     "featuredSub": "Real-time kilogram inventory synced directly with our MariaDB farm ledger.",
     "viewAllProducts": "View All Products",
-    "whyBadge": "The FungiFresh Standard",
-    "whyTitle": "Why Homes & Chefs Choose FungiFresh",
+    "whyBadge": "The ShroomBari Standard",
+    "whyTitle": "Why Homes & Chefs Choose ShroomBari",
     "processBadge": "Clean Substrate Cultivation",
     "processTitle": "Our 4-Step Farm-to-Table Process",
     "processSub": "We combine traditional Odisha paddy-straw beds with climate-controlled fruiting rooms to deliver crisp, chemical-free mushrooms.",
@@ -62,7 +62,7 @@
     "qualitySub": "Whether you cook Odisha Palachatu for a family curry or source 50 kg of Button & Oyster mushrooms for your restaurant, our quality team inspects every tray before dispatch.",
     "wholesaleBadge": "B2B, HORECA & Retail Marts",
     "wholesaleTitle": "Wholesale & Bulk Supply Contracts",
-    "wholesaleSub": "Partner with FungiFresh for consistent daily deliveries to hotels, restaurants, caterers, and organic supermarkets.",
+    "wholesaleSub": "Partner with ShroomBari for consistent daily deliveries to hotels, restaurants, caterers, and organic supermarkets.",
     "requestQuote": "Request Wholesale Quote",
     "whatsappBulk": "WhatsApp Bulk Desk",
     "testimonialsBadge": "Trusted by Kitchens & Families",
@@ -160,7 +160,7 @@
     "dark": "Dark Mode",
     "system": "System Sync",
     "themeHeading": "Brand Color Palette",
-    "themeDesc": "Inspired by our FungiFresh Agro logo — Forest, Leaf, Ocean & Cream.",
+    "themeDesc": "Inspired by our ShroomBari Agro logo — Forest, Leaf, Ocean & Cream.",
     "themes": {
       "forest": "Forest Green (Logo)",
       "leaf": "Fresh Leaf",

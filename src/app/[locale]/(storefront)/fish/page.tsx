@@ -15,7 +15,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Freshwater Fish | River Rohu, Katla, Tilapia & Pangasius",
   description:
-    "Order chemical-free freshwater fish raised in aerated ponds by FungiFresh Agro Pvt. Ltd. Custom dressed and delivered chilled on flake ice.",
+    "Order chemical-free freshwater fish raised in aerated ponds by ShroomBari Agro Pvt. Ltd. Custom dressed and delivered chilled on flake ice.",
   alternates: { canonical: "/fish" },
 };
 

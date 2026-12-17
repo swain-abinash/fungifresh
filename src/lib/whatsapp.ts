@@ -16,7 +16,7 @@ export function sanitizeWhatsappNumber(raw?: string | null): string {
 
 export function buildWhatsAppOrderMessage(input: WhatsAppOrderInput): string {
   const lines = [
-    "Hello FungiFresh!",
+    "Hello ShroomBari!",
     "",
     "I would like to order:",
     "",
@@ -51,7 +51,7 @@ export function buildWhatsAppUrl(input: WhatsAppOrderInput): string {
 
 export function buildGeneralWhatsAppUrl(
   whatsappNumber?: string | null,
-  customMessage = "Hello FungiFresh! I would like to enquire about fresh mushrooms and freshwater fish."
+  customMessage = "Hello ShroomBari! I would like to enquire about fresh & dried mushrooms."
 ): string {
   const phone = sanitizeWhatsappNumber(whatsappNumber);
   return `https://wa.me/${phone}?text=${encodeURIComponent(customMessage)}`;
@@ -84,14 +84,14 @@ export function buildAdminReplyWhatsAppMessage(
   const lines = [
     `Hello ${greetingName},`,
     "",
-    "Thank you for reaching out to FungiFresh Agro Pvt. Ltd.!",
+    "Thank you for reaching out to ShroomBari Agro Pvt. Ltd.!",
     "",
     `We have received your enquiry${productPart}. Our team is happy to confirm today's fresh farm availability and best pricing for you.`,
     "",
     "Please share your delivery address and preferred time slot so we can confirm your dispatch.",
     "",
     "Warm regards,",
-    "FungiFresh Farm Desk",
+    "ShroomBari Farm Desk",
   ];
 
   return lines.join("\n");

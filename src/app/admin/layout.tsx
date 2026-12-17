@@ -19,7 +19,7 @@ export default async function AdminLayout({
   return (
     <div className="min-h-screen bg-[#FAF8F0] lg:flex">
       <AdminSidebar
-        userName={session.user.name || "FungiFresh Admin"}
+        userName={session.user.name || "ShroomBari Admin"}
         userRole={role}
       />
       <main className="flex-1 min-w-0 p-4 sm:p-6 lg:p-8">{children}</main>

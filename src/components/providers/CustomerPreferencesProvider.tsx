@@ -37,10 +37,10 @@ const DEFAULT_PREFS: CustomerPreferencesState = {
   defaultLayout: "grid",
 };
 
-const PREFS_KEY = "fungifresh_prefs_v1";
-const WISHLIST_KEY = "fungifresh_wishlist_v1";
-const COMPARE_KEY = "fungifresh_compare_v1";
-const RECENT_KEY = "fungifresh_recent_v1";
+const PREFS_KEY = "shroombari_prefs_v1";
+const WISHLIST_KEY = "shroombari_wishlist_v1";
+const COMPARE_KEY = "shroombari_compare_v1";
+const RECENT_KEY = "shroombari_recent_v1";
 
 interface ContextValue {
   prefs: CustomerPreferencesState;

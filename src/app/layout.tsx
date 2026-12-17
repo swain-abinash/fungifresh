@@ -39,33 +39,33 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "FungiFresh Agro Pvt. Ltd. | Freshness for a Healthier Tomorrow",
-    template: "%s | FungiFresh Agro Pvt. Ltd.",
+    default: "ShroomBari Agro Pvt. Ltd. | Freshness for a Healthier Tomorrow",
+    template: "%s | ShroomBari Agro Pvt. Ltd.",
   },
   description:
-    "Farm-fresh organic mushrooms, dried gourmet mushrooms, and chemical-free freshwater fish harvested daily by FungiFresh Agro Pvt. Ltd.",
+    "Farm-fresh organic mushrooms, dried gourmet mushrooms, and clean agro produce harvested daily by ShroomBari Agro Pvt. Ltd.",
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
-    siteName: "FungiFresh Agro Pvt. Ltd.",
-    title: "FungiFresh Agro Pvt. Ltd. | Freshness for a Healthier Tomorrow",
+    siteName: "ShroomBari Agro Pvt. Ltd.",
+    title: "ShroomBari Agro Pvt. Ltd. | Freshness for a Healthier Tomorrow",
     description:
-      "Morning-harvested organic mushrooms and clean aerated-pond freshwater fish delivered straight from our farms to your kitchen.",
+      "Morning-harvested Odisha Palachatu, Button, Oyster, Shiitake & Lion's Mane mushrooms delivered straight from our farms to your kitchen.",
     images: [
       {
         url: "/images/hero-farm.jpg",
         width: 1200,
         height: 630,
-        alt: "FungiFresh Agro farm-to-table mushrooms and freshwater fish",
+        alt: "ShroomBari Agro farm-to-table fresh mushrooms",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "FungiFresh Agro Pvt. Ltd. | Freshness for a Healthier Tomorrow",
+    title: "ShroomBari Agro Pvt. Ltd. | Freshness for a Healthier Tomorrow",
     description:
-      "Morning-harvested organic mushrooms and chemical-free freshwater fish.",
+      "Morning-harvested organic mushrooms and agro produce from ShroomBari.",
     images: ["/images/hero-farm.jpg"],
   },
 };

@@ -58,7 +58,7 @@ export function ContactFormsClient({
 
       setCFeedback({
         type: "success",
-        text: "Thank you! Your message has been received by the FungiFresh team.",
+        text: "Thank you! Your message has been received by the ShroomBari team.",
       });
       setCName("");
       setCEmail("");

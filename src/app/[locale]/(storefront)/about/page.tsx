@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = {
   title: "About Us | Our Farm-to-Table Story & Roadmap",
   description:
-    "Learn about FungiFresh Agro Pvt. Ltd. — our organic mushroom farms, sustainable freshwater fisheries, and roadmap into complete organic agriculture.",
+    "Learn about ShroomBari Agro Pvt. Ltd. — our organic mushroom farms, sustainable freshwater fisheries, and roadmap into complete organic agriculture.",
   alternates: { canonical: "/about" },
 };
 
@@ -32,12 +32,12 @@ export default async function AboutPage({
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-5">
-              <Badge variant="leaf">FungiFresh Agro Pvt. Ltd.</Badge>
+              <Badge variant="leaf">ShroomBari Agro Pvt. Ltd.</Badge>
               <h1 className="font-serif text-4xl sm:text-5xl font-bold leading-tight">
                 Building India&apos;s Trusted Integrated Agro &amp; Aquaculture Brand
               </h1>
               <p className="text-[var(--ff-text-muted)] text-base sm:text-lg leading-relaxed">
-                FungiFresh Agro Pvt. Ltd. was founded on a straightforward
+                ShroomBari Agro Pvt. Ltd. was founded on a straightforward
                 promise:{" "}
                 <strong className="text-[var(--ff-primary)]">
                   Freshness for a Healthier Tomorrow.
@@ -62,7 +62,7 @@ export default async function AboutPage({
               <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[var(--ff-border)] shadow-xl">
                 <Image
                   src="/images/about-farm.jpg"
-                  alt="FungiFresh integrated mushroom farm and freshwater aquaculture ponds"
+                  alt="ShroomBari integrated mushroom farm and freshwater aquaculture ponds"
                   fill
                   priority
                   className="object-cover"

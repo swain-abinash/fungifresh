@@ -54,7 +54,7 @@ export function Navbar({
           <Link href="/" className="flex items-center gap-2.5 group shrink-0">
             <div className="relative h-11 w-11 overflow-hidden rounded-full bg-white shadow-sm shrink-0">
               <Image
-                src="/images/fungifresh-mark.png"
+                src="/images/shroombari-mark.png"
                 alt={companyName}
                 fill
                 priority

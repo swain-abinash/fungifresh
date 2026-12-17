@@ -48,8 +48,8 @@ export function AdminSidebar({
           <Link href="/admin" className="flex items-center gap-2.5">
             <div className="relative h-11 w-11 overflow-hidden rounded-full bg-white shadow-sm shrink-0">
               <Image
-                src="/images/fungifresh-mark.png"
-                alt="FungiFresh Agro"
+                src="/images/shroombari-mark.png"
+                alt="ShroomBari Agro"
                 fill
                 priority
                 unoptimized
@@ -59,7 +59,7 @@ export function AdminSidebar({
             </div>
             <div>
               <p className="font-serif text-lg font-bold leading-tight">
-                FungiFresh
+                ShroomBari
               </p>
               <p className="text-[10px] uppercase tracking-widest text-[#A8DC8F]">
                 Admin Console
@@ -136,7 +136,7 @@ export function AdminSidebar({
       <div className="lg:hidden sticky top-0 z-30 flex items-center justify-between border-b border-[#E2DEC9] bg-[#1A442B] px-4 py-3 text-white">
         <div className="flex items-center gap-2">
           <Sprout className="h-5 w-5 text-[#A8DC8F]" />
-          <span className="font-serif font-bold">FungiFresh Admin</span>
+          <span className="font-serif font-bold">ShroomBari Admin</span>
         </div>
         <button
           type="button"

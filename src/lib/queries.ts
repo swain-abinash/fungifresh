@@ -70,15 +70,15 @@ export async function getCompanySettings(): Promise<CompanySettingDTO> {
   });
   if (!settings) {
     return {
-      companyName: "FungiFresh Pvt. Ltd.",
-      tagline: "Freshness from Farm to Table.",
-      email: "hello@fungifresh.com",
+      companyName: "ShroomBari Agro Pvt. Ltd.",
+      tagline: "Freshness for a Healthier Tomorrow",
+      email: "hello@shroombari.com",
       phone: "+91 82607 86910",
       whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "918260786910",
-      address: "Plot 42, Green Valley Agro & Aquaculture Park, Nashik Road, Maharashtra 422101",
-      cityState: "Nashik, Maharashtra, India",
+      address: "Plot 42, Green Valley Agro Park, Bhubaneswar, Odisha 751024",
+      cityState: "Bhubaneswar, Odisha, India",
       businessHours: "Mon - Sun: 6:00 AM - 8:00 PM",
-      announcementText: "Morning-harvested Oyster Mushrooms & Fresh River Rohu — Same-day Farm Dispatch Available!",
+      announcementText: "Dawn-harvested Odisha Palachatu, Button & Oyster Mushrooms — Same-day Farm Dispatch Available!",
       announcementActive: true,
     };
   }

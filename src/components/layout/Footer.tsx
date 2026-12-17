@@ -23,7 +23,7 @@ export function Footer({ settings }: { settings: CompanySettingDTO }) {
             <div className="flex items-center gap-3">
               <div className="relative h-16 w-16 overflow-hidden rounded-full bg-white shadow-md shrink-0">
                 <Image
-                  src="/images/fungifresh-logo.png"
+                  src="/images/shroombari-logo.png"
                   alt={settings.companyName}
                   fill
                   unoptimized

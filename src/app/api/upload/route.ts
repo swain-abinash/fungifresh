@@ -39,7 +39,7 @@ export async function POST(request: Request) {
       }>((resolve, reject) => {
         const stream = cld.uploader.upload_stream(
           {
-            folder: "fungifresh/products",
+            folder: "shroombari/products",
             resource_type: "image",
           },
           (error, result) => {

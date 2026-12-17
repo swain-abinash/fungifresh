@@ -29,7 +29,7 @@ export async function generateMetadata({
     return { title: "Product Not Found" };
   }
 
-  const title = product.seoTitle || `${product.name} | FungiFresh Agro`;
+  const title = product.seoTitle || `${product.name} | ShroomBari Agro`;
   const description = product.seoDescription || product.shortDescription;
   const image = product.images[0]?.url || "/images/hero-farm.jpg";
 

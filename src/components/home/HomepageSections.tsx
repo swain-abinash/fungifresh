@@ -130,8 +130,8 @@ export function HomepageSections({
                   }
                   alt={
                     FEATURES.fisheries
-                      ? "Freshly harvested mushrooms and freshwater fish at FungiFresh Agro farm"
-                      : "Freshly harvested Odisha Palachatu and organic mushrooms at FungiFresh Agro farm"
+                      ? "Freshly harvested mushrooms and freshwater fish at ShroomBari Agro farm"
+                      : "Freshly harvested Odisha Palachatu and organic mushrooms at ShroomBari Agro farm"
                   }
                   fill
                   priority
@@ -185,7 +185,7 @@ export function HomepageSections({
                 <div className="relative h-72 w-full overflow-hidden">
                   <Image
                     src="/images/mushroom-oyster.jpg"
-                    alt="Fresh and dried organic mushrooms cultivated by FungiFresh Agro"
+                    alt="Fresh and dried organic mushrooms cultivated by ShroomBari Agro"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -224,7 +224,7 @@ export function HomepageSections({
                   <div className="relative h-72 w-full overflow-hidden">
                     <Image
                       src="/images/fish-rohu.jpg"
-                      alt="Freshwater Rohu, Katla and Tilapia fish from FungiFresh ponds"
+                      alt="Freshwater Rohu, Katla and Tilapia fish from ShroomBari ponds"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -260,7 +260,7 @@ export function HomepageSections({
                   <div className="relative h-72 w-full overflow-hidden">
                     <Image
                       src="/images/mushroom-shiitake.jpg"
-                      alt="Sun-dried gourmet mushrooms and mushroom powder by FungiFresh Agro"
+                      alt="Sun-dried gourmet mushrooms and mushroom powder by ShroomBari Agro"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -329,7 +329,7 @@ export function HomepageSections({
         </div>
       </section>
 
-      {/* 6. WHY CHOOSE FUNGIFRESH? */}
+      {/* 6. WHY CHOOSE SHROOMBARI? */}
       <section className="py-18 bg-[var(--ff-surface)] border-y border-[var(--ff-border)]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <FadeInUp className="text-center max-w-2xl mx-auto mb-12">
@@ -388,7 +388,7 @@ export function HomepageSections({
               <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[var(--ff-border)] shadow-lg">
                 <Image
                   src="/images/about-farm.jpg"
-                  alt="FungiFresh climate-controlled mushroom rooms and aquaculture ponds"
+                  alt="ShroomBari climate-controlled mushroom rooms and aquaculture ponds"
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"
                   className="object-cover"
@@ -504,7 +504,7 @@ export function HomepageSections({
                   <a
                     href={buildGeneralWhatsAppUrl(
                       settings.whatsappNumber,
-                      "Hello FungiFresh! I would like to enquire about Wholesale / Bulk supply pricing."
+                      "Hello ShroomBari! I would like to enquire about Wholesale / Bulk supply pricing."
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -549,7 +549,7 @@ export function HomepageSections({
                 name: "Sandeep Kulkarni",
                 role: "FreshMart Organic Stores",
                 quote:
-                  "FungiFresh is our most reliable farm supplier. Their harvest-date labels and clean packaging sell out on our shelves every single day.",
+                  "ShroomBari is our most reliable farm supplier. Their harvest-date labels and clean packaging sell out on our shelves every single day.",
               },
             ].map((item, idx) => (
               <FadeInUp key={item.name} delay={idx * 0.06}>

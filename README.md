@@ -1,7 +1,7 @@
-# FungiFresh Pvt. Ltd. — Farm-to-Table Full-Stack Platform
+# ShroomBari Agro Pvt. Ltd. — Farm-to-Table Full-Stack Platform
 
-> **"Freshness from Farm to Table."**  
-> Built for **FungiFresh Pvt. Ltd.** covering organic mushroom cultivation, sustainable freshwater fish farming, WhatsApp-first ordering, and an extensible architecture ready for future organic agriculture and food lines.
+> **"Freshness for a Healthier Tomorrow."**  
+> Built for **ShroomBari Agro Pvt. Ltd.** covering organic mushroom cultivation, sustainable freshwater fish farming (feature-flagged), WhatsApp-first ordering, and an extensible architecture ready for future organic agriculture and food lines.
 
 ---
 
@@ -46,7 +46,8 @@ DATABASE_URL="mysql://root:yourpassword@127.0.0.1:3306/fungifresh"
 AUTH_SECRET="replace-with-32-char-random-secret"
 AUTH_URL="http://localhost:3000"
 NEXT_PUBLIC_SITE_URL="http://localhost:3000"
-NEXT_PUBLIC_WHATSAPP_NUMBER="919876543210"
+NEXT_PUBLIC_WHATSAPP_NUMBER="918260786910"
+NEXT_PUBLIC_ENABLE_FISHERIES="false"
 ```
 
 *(Optional for cloud image uploads)*:
@@ -76,8 +77,8 @@ Open [http://localhost:3000](http://localhost:3000) for the storefront and [http
 
 ### Seeded Admin Credentials
 
-- **Admin:** `admin@fungifresh.com` / `Admin@12345`
-- **Staff:** `staff@fungifresh.com` / `Staff@12345`
+- **Admin:** `admin@shroombari.com` / `Admin@12345`
+- **Staff:** `staff@shroombari.com` / `Staff@12345`
 
 ---
 

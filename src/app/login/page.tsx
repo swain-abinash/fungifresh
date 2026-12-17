@@ -11,7 +11,7 @@ import { Input, Label } from "@/components/ui/input";
 
 export default function LoginPage() {
   const router = useRouter();
-  const [email, setEmail] = useState("admin@fungifresh.com");
+  const [email, setEmail] = useState("admin@shroombari.com");
   const [password, setPassword] = useState("Admin@12345");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -57,8 +57,8 @@ export default function LoginPage() {
           <div className="flex items-center gap-3">
             <div className="relative h-14 w-14 overflow-hidden rounded-full bg-white shadow-sm shrink-0">
               <Image
-                src="/images/fungifresh-logo.png"
-                alt="FungiFresh Agro Pvt. Ltd."
+                src="/images/shroombari-logo.png"
+                alt="ShroomBari Agro Pvt. Ltd."
                 fill
                 priority
                 unoptimized
@@ -68,7 +68,7 @@ export default function LoginPage() {
             </div>
             <div>
               <h1 className="font-serif text-2xl font-bold text-[#18241C]">
-                FungiFresh Admin
+                ShroomBari Admin
               </h1>
               <p className="text-xs text-[#53665A]">
                 Protected Farm &amp; Order Management Portal
@@ -85,7 +85,7 @@ export default function LoginPage() {
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@fungifresh.com"
+                placeholder="admin@shroombari.com"
               />
             </div>
 
@@ -120,11 +120,11 @@ export default function LoginPage() {
           <div className="rounded-xl bg-[#FAF8F0] border border-[#E2DEC9] p-3.5 text-xs text-[#53665A] space-y-1">
             <p className="font-bold text-[#245C3A]">Seeded Demo Access:</p>
             <p>
-              Admin: <code className="font-mono">admin@fungifresh.com</code> /{" "}
+              Admin: <code className="font-mono">admin@shroombari.com</code> /{" "}
               <code className="font-mono">Admin@12345</code>
             </p>
             <p>
-              Staff: <code className="font-mono">staff@fungifresh.com</code> /{" "}
+              Staff: <code className="font-mono">staff@shroombari.com</code> /{" "}
               <code className="font-mono">Staff@12345</code>
             </p>
           </div>
