@@ -273,7 +273,7 @@ model CompanySetting {
   phone              String   @default("+91 98765 43210") @db.VarChar(30)
   whatsappNumber     String   @default("919876543210") @db.VarChar(30)
   address            String   @db.Text
-  cityState          String   @default("Green Valley Agro Park, India") @db.VarChar(160)
+  cityState          String   @default("Dhaua, Odisha, India") @db.VarChar(160)
   businessHours      String   @default("Mon - Sun: 6:00 AM - 8:00 PM") @db.VarChar(160)
   announcementText   String   @default("Morning-harvested Oyster Mushrooms & Fresh River Rohu — Same-day Farm Delivery Available!") @db.VarChar(300)
   announcementActive Boolean  @default(true)
