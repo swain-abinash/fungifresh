@@ -19,6 +19,7 @@ import {
   ShoppingCart,
   Users,
   ArrowRight,
+  Wallet,
 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -36,6 +37,10 @@ export interface AnalyticsPayload {
     unreadMessages: number;
     mushroomTotalRevenue: number;
     fishTotalRevenue: number;
+    dailyExpenses: number;
+    weeklyExpenses: number;
+    monthlyExpenses: number;
+    annualExpenses: number;
   };
   lowStockProducts: {
     productId: string;
@@ -110,7 +115,10 @@ export function DashboardOverviewClient({
             Freshwater Fish.
           </p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
+          <Button asChild variant="outline" size="sm">
+            <Link href="/admin/expenses">Daily Expenses</Link>
+          </Button>
           <Button asChild variant="outline" size="sm">
             <Link href="/admin/inventory">Manage Stock (kg)</Link>
           </Button>
@@ -143,6 +151,51 @@ export function DashboardOverviewClient({
           </Card>
         ))}
       </div>
+
+      {/* Quick Expense Summary Strip */}
+      <Card className="border-[#D8D3B8] bg-[#FAF8F0]/70">
+        <CardContent className="p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#245C3A] text-white">
+              <Wallet className="h-5 w-5" />
+            </div>
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wider text-[#53665A]">
+                Farm Expense Ledger
+              </p>
+              <p className="text-sm font-semibold text-[#18241C]">
+                Live daily-to-annual spend tracking
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 flex-1 lg:max-w-2xl">
+            <div>
+              <p className="text-[11px] font-semibold uppercase text-[#53665A]">Today</p>
+              <p className="font-bold text-[#18241C]">{formatINR(kpis.dailyExpenses)}</p>
+            </div>
+            <div>
+              <p className="text-[11px] font-semibold uppercase text-[#53665A]">This Week</p>
+              <p className="font-bold text-[#18241C]">{formatINR(kpis.weeklyExpenses)}</p>
+            </div>
+            <div>
+              <p className="text-[11px] font-semibold uppercase text-[#53665A]">This Month</p>
+              <p className="font-bold text-[#18241C]">{formatINR(kpis.monthlyExpenses)}</p>
+            </div>
+            <div>
+              <p className="text-[11px] font-semibold uppercase text-[#53665A]">This Year</p>
+              <p className="font-bold text-[#245C3A]">{formatINR(kpis.annualExpenses)}</p>
+            </div>
+          </div>
+
+          <Button asChild size="sm" variant="outline" className="shrink-0">
+            <Link href="/admin/expenses">
+              Track Daily Expenses
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </Button>
+        </CardContent>
+      </Card>
 
       {/* Sales Analytics Chart & Low Stock Alerts */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">

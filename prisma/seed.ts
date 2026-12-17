@@ -1,4 +1,4 @@
-import { PrismaClient, CategoryType, CustomerType, OrderChannel, OrderStatus, EnquiryType, EnquiryStatus, ContactStatus } from "@prisma/client";
+import { PrismaClient, CategoryType, CustomerType, OrderChannel, OrderStatus, EnquiryType, EnquiryStatus, ContactStatus, ExpenseCategory } from "@prisma/client";
 import bcrypt from "bcryptjs";
 
 const prisma = new PrismaClient();
@@ -925,6 +925,80 @@ async function main() {
           message: "Do you allow weekend educational visits to see your mushroom grow rooms and fish ponds?",
           isRead: true,
           status: ContactStatus.REPLIED,
+        },
+      ],
+    });
+  }
+
+  const existingExpenses = await prisma.expense.count();
+  if (existingExpenses === 0) {
+    await prisma.expense.createMany({
+      data: [
+        {
+          title: "Oyster & Palachatu Mushroom Spawn",
+          category: ExpenseCategory.SPAWN_SEEDS,
+          amount: 1450,
+          quantity: 12,
+          unit: "kg",
+          expenseDate: daysAgo(0),
+          paymentMode: "UPI",
+          notes: "Batch #SH-104 fresh spawn bags for Grow Room 1",
+          recordedBy: "Abinash Swain",
+        },
+        {
+          title: "Dry Paddy Straw Bundles",
+          category: ExpenseCategory.SUBSTRATE_STRAW,
+          amount: 980,
+          quantity: 40,
+          unit: "bundles",
+          expenseDate: daysAgo(0),
+          paymentMode: "Cash",
+          notes: "Local harvest paddy straw from Kalajhari supplier",
+          recordedBy: "Abinash Swain",
+        },
+        {
+          title: "PP Growing & Retail Polybags",
+          category: ExpenseCategory.PACKAGING,
+          amount: 620,
+          quantity: 500,
+          unit: "pcs",
+          expenseDate: daysAgo(1),
+          paymentMode: "UPI",
+          notes: "250g & 500g breathable retail packs",
+          recordedBy: "Abinash Swain",
+        },
+        {
+          title: "Farm Bed Preparation & Harvesting Labor",
+          category: ExpenseCategory.LABOR_WAGES,
+          amount: 1800,
+          quantity: 3,
+          unit: "workers",
+          expenseDate: daysAgo(2),
+          paymentMode: "Cash",
+          notes: "Morning spawn mixing & mist room cleaning",
+          recordedBy: "Abinash Swain",
+        },
+        {
+          title: "Delivery Fuel & Chilled Ice Crates",
+          category: ExpenseCategory.TRANSPORT_DELIVERY,
+          amount: 740,
+          quantity: 7,
+          unit: "L",
+          expenseDate: daysAgo(5),
+          paymentMode: "UPI",
+          notes: "Bhubaneswar morning HORECA dispatch route",
+          recordedBy: "Abinash Swain",
+        },
+        {
+          title: "Grow Room Fogger & Cooling Electricity",
+          category: ExpenseCategory.ELECTRICITY_WATER,
+          amount: 2650,
+          quantity: 1,
+          unit: "bill",
+          expenseDate: daysAgo(12),
+          paymentMode: "Bank Transfer",
+          notes: "Monthly farm power & RO humidifier unit",
+          recordedBy: "Abinash Swain",
         },
       ],
     });

@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/prisma";
+import { matchesPeriod } from "@/lib/expenses";
 import {
   DashboardOverviewClient,
   type AnalyticsPayload,
@@ -13,6 +14,7 @@ export default async function AdminOverviewPage() {
     unreadMessages,
     orders,
     inventories,
+    expenses,
   ] = await Promise.all([
     prisma.product.count(),
     prisma.order.count(),
@@ -32,6 +34,9 @@ export default async function AdminOverviewPage() {
           select: { id: true, name: true, slug: true, productType: true },
         },
       },
+    }),
+    prisma.expense.findMany({
+      select: { amount: true, expenseDate: true },
     }),
   ]);
 
@@ -87,6 +92,19 @@ export default async function AdminOverviewPage() {
     }
   }
 
+  const dailyExpenses = expenses
+    .filter((e) => matchesPeriod(e.expenseDate, "today"))
+    .reduce((sum, e) => sum + Number(e.amount), 0);
+  const weeklyExpenses = expenses
+    .filter((e) => matchesPeriod(e.expenseDate, "week"))
+    .reduce((sum, e) => sum + Number(e.amount), 0);
+  const monthlyExpenses = expenses
+    .filter((e) => matchesPeriod(e.expenseDate, "month"))
+    .reduce((sum, e) => sum + Number(e.amount), 0);
+  const annualExpenses = expenses
+    .filter((e) => matchesPeriod(e.expenseDate, "year"))
+    .reduce((sum, e) => sum + Number(e.amount), 0);
+
   const payload: AnalyticsPayload = {
     kpis: {
       totalProducts,
@@ -98,6 +116,10 @@ export default async function AdminOverviewPage() {
       unreadMessages,
       mushroomTotalRevenue,
       fishTotalRevenue,
+      dailyExpenses,
+      weeklyExpenses,
+      monthlyExpenses,
+      annualExpenses,
     },
     lowStockProducts,
     recentOrders: orders.slice(0, 6).map((o) => ({
