@@ -200,5 +200,27 @@
     "chatWhatsapp": "Chat on WhatsApp",
     "rights": "All rights reserved.",
     "pillars": "Cultivated & Harvested Responsibly · Mushrooms · Fisheries · Organic Agro"
+  },
+  "faq": {
+    "badge": "Buyer & Chef Questions",
+    "title": "Frequently Asked Questions About Our Mushrooms",
+    "items": [
+      {
+        "q": "Which fresh mushroom varieties does ShroomBari Pvt. Ltd. grow daily?",
+        "a": "We harvest fresh Odisha Palachatu (Paddy Straw Mushroom), White Button, Cremini Brown Button, Pearl Oyster, Odisha Dhingri Grey Oyster, Pink Rose Oyster, Milky White (Calocybe indica), Forest Shiitake, and Lion's Mane mushrooms every morning at our Kalajhari Rd, Dhaua farm."
+      },
+      {
+        "q": "Are ShroomBari mushrooms grown without chemical whiteners or preservatives?",
+        "a": "Yes. 100% of our fresh and sun-dried mushrooms are grown on sterilized paddy straw, organic compost, or hardwood sawdust without formalin, chlorine bleaches, or artificial preservatives."
+      },
+      {
+        "q": "How do retail and bulk HORECA customers order mushrooms on WhatsApp?",
+        "a": "Select any product, pick your quantity in kilograms (starting from 0.5 kg for homes or 10–200 kg for hotels, restaurants, and supermarkets), and click Order via WhatsApp. Your order details open directly in WhatsApp with our farm dispatch team."
+      },
+      {
+        "q": "How long do sun-dried mushrooms and mushroom powder stay fresh?",
+        "a": "Our solar-dehydrated Odisha Palachatu, Sun-Dried Oyster Slices, Dried Shiitake Caps, and Organic Oyster Mushroom Powder stay naturally fresh for 6 to 9 months in sealed moisture-barrier packs."
+      }
+    ]
   }
 }

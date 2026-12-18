@@ -6,6 +6,7 @@ import { useTranslations } from "next-intl";
 import {
   ArrowRight,
   CheckCircle2,
+  ChevronDown,
   Droplets,
   Fish,
   Leaf,
@@ -36,6 +37,8 @@ export function HomepageSections({
   settings: CompanySettingDTO;
 }) {
   const t = useTranslations("home");
+  const tFaq = useTranslations("faq");
+  const faqItems = tFaq.raw("items") as { q: string; a: string }[];
 
   return (
     <>
@@ -572,6 +575,37 @@ export function HomepageSections({
                   </div>
                 </div>
               </FadeInUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 10.5 MUSHROOM FAQS (SEO & BUYER CLARITY) */}
+      <section className="py-16 bg-[var(--ff-bg)] border-t border-[var(--ff-border)]">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <FadeInUp className="text-center max-w-2xl mx-auto mb-10">
+            <Badge variant="default" className="mb-3">
+              {tFaq("badge")}
+            </Badge>
+            <h2 className="font-serif text-3xl font-bold sm:text-4xl">
+              {tFaq("title")}
+            </h2>
+          </FadeInUp>
+
+          <div className="space-y-3">
+            {faqItems.map((item) => (
+              <details
+                key={item.q}
+                className="group rounded-2xl border border-[var(--ff-border)] bg-[var(--ff-surface)] p-5 shadow-sm transition-colors open:border-[var(--ff-secondary)]"
+              >
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-bold text-base text-[var(--ff-text)]">
+                  <span>{item.q}</span>
+                  <ChevronDown className="h-5 w-5 shrink-0 text-[var(--ff-primary)] transition-transform group-open:rotate-180" />
+                </summary>
+                <p className="mt-3 text-sm leading-relaxed text-[var(--ff-text-muted)]">
+                  {item.a}
+                </p>
+              </details>
             ))}
           </div>
         </div>

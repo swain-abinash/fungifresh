@@ -39,11 +39,43 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "ShroomBari Pvt. Ltd. | Freshness for a Healthier Tomorrow",
+    default: "ShroomBari Pvt. Ltd. | Fresh Odisha Palachatu, Button, Oyster & Gourmet Mushrooms",
     template: "%s | ShroomBari Pvt. Ltd.",
   },
   description:
-    "Farm-fresh organic mushrooms, dried gourmet mushrooms, and clean agro produce harvested daily by ShroomBari Pvt. Ltd.",
+    "Order farm-fresh Odisha Palachatu (Paddy Straw), White & Cremini Button, Pearl & King Oyster, Shiitake, Milky, Lion's Mane & Sun-Dried Mushrooms direct from ShroomBari Pvt. Ltd., Kalajhari Rd, Dhaua.",
+  keywords: [
+    "ShroomBari",
+    "ShroomBari Pvt Ltd",
+    "fresh mushrooms Odisha",
+    "Odisha Palachatu mushroom",
+    "paddy straw mushroom Bhubaneswar",
+    "white button mushroom wholesale Odisha",
+    "pearl oyster mushroom farm India",
+    "cremini button mushroom",
+    "forest shiitake mushroom India",
+    "lions mane mushroom India",
+    "milky white mushroom Calocybe indica",
+    "sun dried mushroom powder",
+    "mushroom farm Dhaua Kalajhari",
+    "organic mushroom supplier HORECA",
+    "ପାଳ ଛତୁ",
+    "ତାଜା ଛତୁ ଓଡ଼ିଶା",
+    "ताज़ा मशरूम",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  ...(process.env.GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+    : {}),
   openGraph: {
     type: "website",
     locale: "en_IN",

@@ -10,9 +10,17 @@ import { Badge } from "@/components/ui/badge";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Fresh & Dried Organic Mushrooms | Oyster, Button, Shiitake & Milky",
+  title: "Buy Fresh & Dried Mushrooms | Palachatu, Button, Oyster & Shiitake",
   description:
-    "Shop freshly harvested and sun-dried Pearl Oyster, White Button, Forest Shiitake, and Milky Mushrooms grown organically by ShroomBari Pvt. Ltd.",
+    "Order freshly harvested Odisha Palachatu (Paddy Straw), White & Cremini Button, Pearl, Grey, Pink & King Oyster, Shiitake, Milky, Lion's Mane & Sun-Dried Mushrooms direct from ShroomBari Pvt. Ltd.",
+  keywords: [
+    "buy fresh mushrooms Odisha",
+    "Odisha Palachatu paddy straw mushroom",
+    "white button mushroom per kg price",
+    "pearl oyster mushroom farm",
+    "shiitake mushroom fresh India",
+    "dried mushroom powder",
+  ],
   alternates: { canonical: "/mushrooms" },
 };
 

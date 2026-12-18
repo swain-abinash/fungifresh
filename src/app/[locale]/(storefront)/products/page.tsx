@@ -8,9 +8,16 @@ import { Badge } from "@/components/ui/badge";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "All Farm Products | Mushrooms, Dried & Fresh Fish",
+  title: "All Mushroom & Farm Products | Retail & Bulk Kg Catalog",
   description:
-    "Browse fresh mushrooms, sun-dried mushrooms, freshwater fish, and organic agro produce from ShroomBari Pvt. Ltd.",
+    "Browse 14+ fresh mushrooms, sun-dried gourmet mushrooms, mushroom protein powder, and circular organic agro produce from ShroomBari Pvt. Ltd.",
+  keywords: [
+    "mushroom catalog India",
+    "wholesale mushroom price per kg",
+    "Odisha mushroom supplier",
+    "sun dried mushrooms online",
+    "ShroomBari products",
+  ],
   alternates: { canonical: "/products" },
 };
 

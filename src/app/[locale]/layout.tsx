@@ -13,19 +13,46 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const titles: Record<string, string> = {
-    en: "ShroomBari Pvt. Ltd. | Freshness for a Healthier Tomorrow",
-    hi: "श्रूमबाड़ी प्रा. लि. | खेत से थाली तक ताज़गी",
-    or: "ଶ୍ରୁମବାଡ଼ି ପ୍ରା. ଲି. | କ୍ଷେତରୁ ଥାଳି ପର୍ଯ୍ୟନ୍ତ ତାଜାପଣ",
+    en: "ShroomBari Pvt. Ltd. | Buy Fresh Odisha Palachatu, Button & Oyster Mushrooms",
+    hi: "श्रूमबाड़ी प्रा. लि. | ताज़ा ओडिशा पालाछतु, बटन और ऑयस्टर मशरूम",
+    or: "ଶ୍ରୁମବାଡ଼ି ପ୍ରା. ଲି. | ତାଜା ଓଡ଼ିଶା ପାଳ ଛତୁ, ବଟନ୍ ଓ ଓଏଷ୍ଟର ଛତୁ",
   };
   const descriptions: Record<string, string> = {
-    en: "Farm-fresh organic mushrooms, dried mushrooms, and agro produce harvested daily by ShroomBari Pvt. Ltd.",
-    hi: "श्रूमबाड़ी प्रा. लि. द्वारा उगाए गए ताज़े व सूखे मशरूम और कृषि उत्पाद।",
-    or: "ଶ୍ରୁମବାଡ଼ି ପ୍ରା. ଲି. ଦ୍ୱାରା ଉତ୍ପାଦିତ ତାଜା ଓ ଶୁଖିଲା ଛତୁ ଏବଂ କୃଷି ସାମଗ୍ରୀ।",
+    en: "Buy pesticide-free Odisha Palachatu, White & Cremini Button, Pearl & King Oyster, Shiitake, Milky, Lion's Mane & Sun-Dried Mushrooms direct from ShroomBari Pvt. Ltd., Dhaua, Odisha.",
+    hi: "श्रूमबाड़ी प्रा. लि. से सीधे फार्म-ताज़ा ओडिशा पालाछतु, बटन, ऑयस्टर, शिटाके, मिल्की और सूखे मशरूम ऑर्डर करें।",
+    or: "ଶ୍ରୁମବାଡ଼ି ପ୍ରା. ଲି. ରୁ ସିଧାସଳଖ ତାଜା ଓଡ଼ିଶା ପାଳ ଛତୁ, ବଟନ୍, ଢିଙ୍ଗିରି, ଶିଟାକେ ଏବଂ ଶୁଖିଲା ଛତୁ ଅର୍ଡର କରନ୍ତୁ।",
+  };
+  const keywordsByLocale: Record<string, string[]> = {
+    en: [
+      "ShroomBari",
+      "Odisha Palachatu mushroom",
+      "Paddy straw mushroom buy online",
+      "Fresh white button mushroom Bhubaneswar",
+      "Oyster mushroom supplier Odisha",
+      "Dried mushrooms India",
+    ],
+    hi: [
+      "श्रूमबाड़ी",
+      "ताज़ा मशरूम ऑनलाइन",
+      "ओडिशा पालाछतु मशरूम",
+      "बटन मशरूम की कीमत",
+      "ऑयस्टर मशरूम फार्म",
+      "सूखा मशरूम पाउडर",
+    ],
+    or: [
+      "ଶ୍ରୁମବାଡ଼ି",
+      "ଓଡ଼ିଶା ପାଳ ଛତୁ",
+      "ତାଜା ଛତୁ ଦର",
+      "ଢିଙ୍ଗିରି ଛତୁ",
+      "ବଟନ୍ ଛତୁ ଓଡ଼ିଶା",
+      "ଶୁଖିଲା ପାଳ ଛତୁ",
+    ],
   };
 
   return {
     title: titles[locale] ?? titles.en,
     description: descriptions[locale] ?? descriptions.en,
+    keywords: keywordsByLocale[locale] ?? keywordsByLocale.en,
     alternates: {
       languages: {
         en: "/",
